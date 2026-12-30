@@ -4,6 +4,9 @@ dist/
 # generated types
 .astro/
 
+# generated deployment reports
+.gstack/deploy-reports/
+
 # dependencies
 node_modules/
 

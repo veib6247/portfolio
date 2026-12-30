@@ -1,0 +1,8 @@
+# Pushing staging triggers a Vercel preview. Merging into main can release production.
+prefix_rule(pattern=["git", "push"], decision="prompt")
+prefix_rule(pattern=["gh", "pr", "merge"], decision="prompt")
+
+# Vercel can deploy without a subcommand, including through package runners.
+prefix_rule(pattern=[["vercel", "vc"]], decision="prompt")
+prefix_rule(pattern=[["bunx", "npx"], ["vercel", "vercel@latest"]], decision="prompt")
+prefix_rule(pattern=["bun", "x", ["vercel", "vercel@latest"]], decision="prompt")

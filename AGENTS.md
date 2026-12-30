@@ -1,3 +1,13 @@
+## Portfolio review and release
+
+Use this file as the source of truth for work on bryisdoinghisbest.com.
+
+- For every site change, run `bun run check` and `bun run build`.
+- For changes to metadata, indexing, structured data, or the résumé, also run `bun run verify:search`.
+- For visual changes, use OpenCode’s built-in `browser` skill to check desktop and mobile layouts. Navigate by keyboard, confirm focus stays visible, and download the résumé to verify that the PDF opens.
+- Use the Vercel preview for the `staging` branch for the first review. Pushing to `staging` triggers a preview deployment.
+- Get explicit approval before pushing, merging, deploying, or publishing. Keep approval prompts enabled; never use `--auto`.
+
 ## Development
 
 When starting the dev server, use background mode:

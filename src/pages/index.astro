@@ -50,10 +50,9 @@ const initials = `${publicProfile.givenName[0]}${publicProfile.familyName[0]}`;
 				<div class="hero-copy" data-reveal>
 					<p class="eyebrow">{publicProfile.jobTitle} · {profileLocation}</p>
 					<h1 id="hero-title">{publicProfile.givenName}<br /><em>{publicProfile.familyName}</em></h1>
-					<p class="hero-statement">I translate product and operational needs into technical direction and lead delivery.</p>
+					<p class="hero-statement">I lead IT teams and build software that improves how people work.</p>
 					<p class="hero-summary">
-						I work across fintech platforms, payment systems, internal tools, and artificial intelligence (AI) products.
-						At Payreto, I partner with the Chief Executive Officer (CEO) on product discovery and serve as the primary Scrum Master across delivery initiatives.
+						I manage IT Solutions and Helpdesk at Payreto. I’ve spent {publicProfile.experience} in technical support, payments and software delivery, and I still build web applications and automate data transfers.
 					</p>
 					<div class="hero-actions no-print">
 						<a class="button primary" href="#work">
@@ -72,8 +71,8 @@ const initials = `${publicProfile.givenName[0]}${publicProfile.familyName[0]}`;
 					<dl>
 						<div><dt>Experience</dt><dd>{publicProfile.experience}</dd></div>
 						<div><dt>Current company</dt><dd>{publicProfile.currentEmployer.name}</dd></div>
-						<div><dt>Primary domain</dt><dd>Fintech and payment systems</dd></div>
-						<div><dt>Operating range</dt><dd>Discovery, architecture, delivery</dd></div>
+						<div><dt>Primary domain</dt><dd>IT management and fintech</dd></div>
+						<div><dt>Operating range</dt><dd>Service delivery, engineering and operations</dd></div>
 						<div><dt>Email</dt><dd><a href={`mailto:${publicProfile.email}`}>{publicProfile.email}</a></dd></div>
 						<div><dt>GitHub</dt><dd><a href={publicProfile.github} rel="me">{githubLabel}</a></dd></div>
 					</dl>
@@ -81,9 +80,9 @@ const initials = `${publicProfile.givenName[0]}${publicProfile.familyName[0]}`;
 			</div>
 			<div class="accountability-strip">
 				<div class="shell">
-					<span><strong>{publicProfile.experience}</strong> across technical operations and delivery</span>
-					<span><strong>Fintech</strong> and payment systems</span>
-					<span><strong>Operating range:</strong> discovery, architecture, and delivery</span>
+					<span><strong>{publicProfile.experience}</strong> in support and software delivery</span>
+					<span><strong>Teams:</strong> IT Solutions and Helpdesk</span>
+					<span><strong>Hands-on work:</strong> web apps and data automation</span>
 				</div>
 			</div>
 		</section>
@@ -96,14 +95,14 @@ const initials = `${publicProfile.givenName[0]}${publicProfile.familyName[0]}`;
 				</div>
 				<div class="section-body">
 					<div class="section-heading" data-reveal>
-						<h2 id="profile-title">From technical direction <em>to delivery</em></h2>
-						<p>I am a {publicProfile.jobTitle} based in {profileLocation}. I translate business questions into system decisions and lead delivery across fintech platforms, payment systems, internal tools, and AI products.</p>
+						<h2 id="profile-title">Leading teams and staying <em>close to the technology</em></h2>
+						<p>I work with department heads to decide what to build next and when to deliver it. I advise executives on product priorities, vendor selection and AI initiatives.</p>
 					</div>
 					<div class="leadership-grid">
-						<article data-reveal><span>01</span><h3>Product discovery</h3><p>I partner with executive leadership to shape problem statements, assess opportunities, and translate findings into technical priorities.</p></article>
-						<article data-reveal><span>02</span><h3>Technical direction</h3><p>I guide architecture, integration choices, security practices, and delivery standards across payment and internal platforms.</p></article>
-						<article data-reveal><span>03</span><h3>Delivery leadership</h3><p>I lead sprint planning, prioritization, risk management, and stakeholder alignment as the primary Scrum Master across projects.</p></article>
-						<article data-reveal><span>04</span><h3>Team development</h3><p>I support cross-functional engineering teams through technical guidance, code review practices, and developer mentorship.</p></article>
+						<article data-reveal><span>01</span><h3>IT service delivery</h3><p>I set priorities for application releases, user support, incident escalation and employee onboarding.</p></article>
+						<article data-reveal><span>02</span><h3>People management</h3><p>I coach staff, review performance and coordinate hiring and training across both teams.</p></article>
+						<article data-reveal><span>03</span><h3>Technology planning</h3><p>I review project risks and schedules with leadership and weigh cost, risk and operational needs when recommending purchases.</p></article>
+						<article data-reveal><span>04</span><h3>Security and resilience</h3><p>I work with the Infrastructure Lead on security controls, disaster recovery plans and audit preparation for the Payment Card Industry Data Security Standard (PCI DSS).</p></article>
 					</div>
 				</div>
 			</div>
@@ -142,8 +141,8 @@ const initials = `${publicProfile.givenName[0]}${publicProfile.familyName[0]}`;
 				</div>
 				<div class="section-body">
 					<div class="section-heading" data-reveal>
-						<h2 id="experience-title">From payment operations <em>to technology leadership</em></h2>
-						<p>At Payreto, I advanced from payment operations and client solutions into technology leadership. Each role expanded my responsibilities across architecture, products, teams, and delivery.</p>
+						<h2 id="experience-title">From payment operations <em>to IT management</em></h2>
+						<p>I joined Payreto to support payment gateways. I moved into building internal tools, then leading engineering projects and managing the teams that deliver applications and support employees.</p>
 					</div>
 
 					<div class="company-heading" data-reveal>
@@ -211,7 +210,7 @@ const initials = `${publicProfile.givenName[0]}${publicProfile.familyName[0]}`;
 						<p>{publicProfile.education.institution} · {publicProfile.education.year}</p>
 					</div>
 					<div class="certification-list" data-reveal>
-						<p class="eyebrow">Certifications</p>
+						<p class="eyebrow">Professional training</p>
 						<ul>
 							{certifications.map(([year, credential, provider]) => (
 								<li><time>{year}</time><span>{credential}</span><small>{provider}</small></li>
@@ -229,7 +228,7 @@ const initials = `${publicProfile.givenName[0]}${publicProfile.familyName[0]}`;
 					<h2 id="contact-title">Let's discuss<br /><em>the work.</em></h2>
 				</div>
 				<div class="contact-copy" data-reveal>
-					<p>Email me to discuss technology leadership, fintech platforms, payment systems, product delivery, or other complex technical projects.</p>
+					<p>Email me to discuss IT management, service delivery, payment systems or opportunities to automate manual work.</p>
 					<div class="contact-actions no-print">
 						<a class="button primary" href={`mailto:${publicProfile.email}`}>Email {publicProfile.givenName} <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 8h10m-4-4 4 4-4 4" /></svg></a>
 						<a class="button" href={downloadPath} download={RESUME_FILENAME}>Download resume <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M8 1v9m0 0 4-4m-4 4L4 6M2 14h12" /></svg></a>

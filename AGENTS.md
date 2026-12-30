@@ -5,8 +5,15 @@ Use this file as the source of truth for work on bryisdoinghisbest.com.
 - For every site change, run `bun run check` and `bun run build`.
 - For changes to metadata, indexing, structured data, or the résumé, also run `bun run verify:search`.
 - For visual changes, use OpenCode’s built-in `browser` skill to check desktop and mobile layouts. Navigate by keyboard, confirm focus stays visible, and download the résumé to verify that the PDF opens.
-- Use the Vercel preview for the `staging` branch for the first review. Pushing to `staging` triggers a preview deployment.
-- Get explicit approval before pushing, merging, deploying, or publishing. Keep approval prompts enabled; never use `--auto`.
+
+### Branches and pull requests
+
+Get explicit approval before pushing, merging, deploying, or publishing. Keep approval prompts enabled; never use `--auto`.
+
+1. Before editing, fetch the latest `origin/staging` and create a branch from it. Use `feat/`, `fix/`, `chore/`, or `docs/` followed by a short description. Only work directly on `staging` or `main` if the user explicitly requests it.
+2. Make and verify the changes on that branch. Run the applicable checks above, then push the branch and open a pull request into `staging` for code review.
+3. After approval, merge the pull request into `staging`. This triggers a Vercel preview deployment. Review the staging preview before proceeding.
+4. Open a separate pull request from `staging` into `main` for production review. Wait for explicit production approval before merging.
 
 ## Development
 

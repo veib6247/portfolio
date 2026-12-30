@@ -1,4 +1,3 @@
-export const PROFILE_PAGE_TITLE = 'Bryan Olandres | Senior Technology Lead';
 export const RESUME_FILENAME = 'Bryan-Olandres-Resume.pdf';
 export const RESUME_PATH = `/${RESUME_FILENAME}`;
 
@@ -6,9 +5,9 @@ export const publicProfile = {
 	name: 'Bryan Olandres',
 	givenName: 'Bryan',
 	familyName: 'Olandres',
-	jobTitle: 'Senior Technology Lead',
+	jobTitle: 'IT Manager',
 	description:
-		'Bryan Olandres is a Senior Technology Lead with 10+ years of experience across fintech platforms, payment gateways, full-stack engineering, and technical delivery.',
+		'Bryan Olandres is an IT Manager at Payreto. He leads IT Solutions and Helpdesk and has 10+ years of experience in technical support, payments and software delivery.',
 	email: 'bryan.olandres.6247@gmail.com',
 	location: {
 		city: 'Pasig City',
@@ -31,57 +30,78 @@ export const publicProfile = {
 	},
 } as const;
 
+export const PROFILE_PAGE_TITLE = `${publicProfile.name} | ${publicProfile.jobTitle}`;
+
 export const selectedWork = [
 	{
-		code: '01 / Product assessment',
-		title: 'AI voice and chatbot product',
+		code: '01 / Engineering leadership',
+		title: 'Recruitment reporting',
 		description:
-			'Led a feasibility assessment and developed a high-level system design for an AI voice and chatbot product using open-source technologies. Evaluated architecture, integration patterns, operational requirements, delivery risks, and external vendors.',
-		scope: 'Feasibility · System design · Vendor evaluation',
+			'I led engineering delivery for an internal recruitment platform. Our team added reports showing where candidates came from and improved how recruiters tracked interviews and measured their work.',
+		scope: 'Recruitment · Reporting · Interview tracking',
 	},
 	{
-		code: '02 / Delivery oversight',
-		title: 'Corporate disbursement tool',
+		code: '02 / Data automation',
+		title: 'Hourly payment file transfers',
 		description:
-			'Oversaw the delivery of an internal tool supporting high-volume corporate payouts and secure multi-ledger workflows. Provided technical governance and maintained alignment between product requirements and delivery.',
-		scope: 'Payments · Multi-ledger workflows · Governance',
+			'I worked with Operations to automate hourly transfers of transaction files from four payment gateway SFTP servers to Google Cloud Storage using Python on DigitalOcean.',
+		scope: 'Python · DigitalOcean · Google Cloud Storage',
 	},
 	{
-		code: '03 / Internal platform',
+		code: '03 / Payments',
+		title: 'Corporate disbursement application',
+		description:
+			'I led delivery of an application for corporate payouts across multiple ledgers. I guided the team through code reviews, integration testing and releases.',
+		scope: 'Payments · Integration testing · Releases',
+	},
+	{
+		code: '04 / Product assessment',
+		title: 'AI product evaluation',
+		description:
+			'I prepared a roadmap briefing for the CEO on adding AI to the company wiki. I also evaluated vendors and open-source tools for a voice and chat assistant.',
+		scope: 'Product discovery · Vendor evaluation · Conversational AI',
+	},
+	{
+		code: '05 / Integration testing',
 		title: 'Payment-gateway testing tool',
 		description:
-			'Led the design and development of an internal testing tool that simplified end-to-end payment-gateway integration.',
+			'I led development of a tool that let teams verify payment gateway integrations from end to end.',
 		scope: 'Integration testing · Payment gateways · Tooling',
 	},
 	{
-		code: '04 / Workflow design',
+		code: '06 / Workflow design',
 		title: 'Centralized hiring tracker',
 		description:
-			'Architected and launched a centralized tracker that made it easier for Human Resources and technical leads to coordinate applicant workflows.',
+			'I designed and launched a shared tracker so HR and technical leads could see each candidate’s progress through interviews.',
 		scope: 'Internal product · Workflow coordination',
 	},
 ] as const;
 
 export const payretoRoles = [
 	{
-		period: 'Jun 2026 to Present',
-		title: 'Senior Technology Lead',
-		copy: 'Bryan partners with the Chief Executive Officer (CEO) on product discovery and technical direction. He leads delivery priorities, risk management, stakeholder alignment, system design, vendor evaluation, and team development while serving as the primary Scrum Master across projects.',
+		period: 'Dec 2026 to Present',
+		title: 'Interim Jr. Technology Manager',
+		copy: 'Lead IT Solutions and Helpdesk, set delivery and support priorities, and coach staff across both teams. Review project risks and purchasing decisions with leadership. Work with the Infrastructure Lead on security controls, disaster recovery and PCI DSS audit preparation.',
+	},
+	{
+		period: 'Jun 2026 to Dec 2026',
+		title: 'Interim Senior Technology Lead',
+		copy: 'Led engineering for a recruitment platform. Served as Scrum Master, then handed day-to-day coordination to the project manager while retaining responsibility for technical decisions and delivery risks. Briefed leadership on AI options and coordinated planning for a task mining pilot.',
 	},
 	{
 		period: 'Jan 2025 to May 2026',
 		title: 'Technology Lead',
-		copy: 'Provided technical governance, architecture strategy, and product alignment across payment platforms and internal systems. Guided sprint execution and engineering delivery through a business leadership transition, oversaw the corporate disbursement tool, and drafted the company-wide AI governance policy.',
+		copy: 'Led delivery of a corporate disbursement application and worked with Operations to automate hourly payment file transfers. Drafted the company’s AI governance policy and guided teams adopting AI tools.',
 	},
 	{
 		period: 'Oct 2022 to Jan 2025',
 		title: 'Client Solutions Specialist',
-		copy: 'Led internal initiatives including a payment-gateway testing tool, a hiring operations tracker, and high-availability microservices built with Python, TypeScript, and Vue.js.',
+		copy: 'Led development of a payment gateway testing tool, launched a hiring tracker and built internal services with Python, TypeScript and Vue.js to automate manual work.',
 	},
 	{
 		period: 'May 2019 to Oct 2022',
 		title: 'Payment Gateway Specialist',
-		copy: 'Administered international transaction gateways supporting multi-currency, cross-border accounts and secure vendor integrations. Diagnosed production infrastructure issues to maintain transaction availability.',
+		copy: 'Configured gateways for cross-border payments in multiple currencies, maintained provider connections and investigated incidents affecting transaction processing.',
 	},
 ] as const;
 
@@ -101,33 +121,35 @@ export const earlierRoles = [
 	{
 		period: 'Summer 2011',
 		company: 'Department of Environment and Natural Resources',
-		role: 'Records Officer, On-the-Job Training',
+		role: 'Records Officer Intern',
 		copy: 'Organized land titles and official records for accurate filing and retrieval.',
 	},
 ] as const;
 
 export const capabilityGroups = [
 	{
-		label: 'Leadership and delivery',
+		label: 'Management',
 		items: [
-			'Technology strategy',
-			'Technical roadmaps',
+			'IT service delivery',
+			'Coaching',
+			'Procurement',
 			'Product discovery',
-			'Agile Scrum',
-			'Project management',
-			'Stakeholder management',
+			'Scrum',
 			'Vendor evaluation',
-			'Developer mentorship',
+			'AI governance',
 		],
 	},
 	{
-		label: 'Engineering',
+		label: 'Development',
 		items: [
 			'Python',
 			'FastAPI',
 			'Flask',
 			'Django',
 			'TypeScript',
+			'React',
+			'Next.js',
+			'Laravel',
 			'Hono',
 			'Drizzle ORM',
 			'Go',
@@ -138,7 +160,11 @@ export const capabilityGroups = [
 		],
 	},
 	{
-		label: 'Payments and operations',
+		label: 'Operations',
+		items: ['DigitalOcean', 'Docker', 'Google Cloud Storage', 'Cloudflare', 'GitHub', 'CI/CD', 'Test automation'],
+	},
+	{
+		label: 'Payments',
 		items: [
 			'Payment gateways',
 			'ACI Worldwide',
@@ -147,20 +173,6 @@ export const capabilityGroups = [
 			'NORBr',
 			'SEON',
 			'Nethone',
-			'DigitalOcean',
-			'Continuous Integration/Continuous Delivery (CI/CD)',
-			'Test automation',
-		],
-	},
-	{
-		label: 'AI product work',
-		items: [
-			'Generative AI',
-			'Large language models',
-			'Conversational AI',
-			'Voice and chatbot architecture',
-			'Open-source AI evaluation',
-			'AI governance',
 		],
 	},
 ] as const;
@@ -283,8 +295,8 @@ export function buildProfileMarkdown(site: string) {
 		`- **Current role:** ${publicProfile.jobTitle}`,
 		`- **Current employer:** ${publicProfile.currentEmployer.name}`,
 		`- **Location:** ${publicProfile.location.city}, ${publicProfile.location.country}`,
-		`- **Experience:** ${publicProfile.experience} across technical operations, engineering, and delivery`,
-		`- **Primary domains:** fintech platforms, payment systems, internal tools, and artificial intelligence (AI) product work`,
+		`- **Experience:** ${publicProfile.experience} across technical support, payments and software delivery`,
+		'- **Primary domains:** IT management, service delivery, payment systems, web applications and data automation',
 		`- **Canonical profile:** ${homeUrl}`,
 		'',
 		'## Current scope',
@@ -306,7 +318,7 @@ export function buildProfileMarkdown(site: string) {
 		'',
 		`${publicProfile.education.degree}, ${publicProfile.education.institution} (${publicProfile.education.year})`,
 		'',
-		'## Certifications',
+		'## Professional training',
 		'',
 		...certificationLines,
 		'',
@@ -333,7 +345,7 @@ export function buildLlmsText(site: string) {
 		'',
 		'## Profile',
 		'',
-		`- [Canonical portfolio](${homeUrl}): Professional profile, selected work, career history, technical range, education, certifications, and contact details.`,
+		`- [Canonical portfolio](${homeUrl}): Professional profile, selected work, career history, technical range, education, training and contact details.`,
 		`- [Markdown profile](${new URL('/profile.md', site).toString()}): Plain-text version of the verified public profile.`,
 		`- [JSON-LD profile](${new URL('/profile.json', site).toString()}): Schema.org graph for Bryan Olandres, the portfolio page, the website, and his current employer.`,
 		'',

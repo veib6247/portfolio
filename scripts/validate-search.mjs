@@ -8,8 +8,8 @@ const readBinary = (path) => readFile(new URL(`../${path}`, import.meta.url));
 const sha256 = (content) => createHash('sha256').update(content).digest('hex');
 const resumeFilename = 'Bryan-Olandres-Resume.pdf';
 const resumePath = `/${resumeFilename}`;
-const expectedResumeHash = '247d5d322185d49d008204e1b21fbe52bf56ab162b0cdffbb80487363744cdf6';
-const expectedSocialCardHash = '85053642c57449916fd25c53cd622344f92caf2579b7bb89a83bc45b71242980';
+const expectedResumeHash = 'ebadda795d4000915148acc066d69b5ae7818acc2fa9b50b38347a9f8df1cc47';
+const expectedSocialCardHash = '380376f80a97e3f8664d0da829de7a71e7cc57f1a5dd6a958c3808dcd4e5fee3';
 const isPreviewBuild = process.env.VERCEL_ENV === 'preview';
 
 const [
@@ -58,10 +58,16 @@ const person = nodes.get('Person');
 assert.equal(profilePage.mainEntity['@id'], person['@id']);
 assert.equal(person.mainEntityOfPage['@id'], profilePage['@id']);
 assert.equal(person.name, 'Bryan Olandres');
-assert.equal(person.jobTitle, 'Senior Technology Lead');
+assert.equal(person.jobTitle, 'IT Manager');
+assert.equal(person.hasOccupation.name, person.jobTitle);
+assert.equal(profilePage.name, 'Bryan Olandres | IT Manager');
+assert(html.includes(`<title>${profilePage.name}</title>`));
+assert(profileMarkdown.includes('**Current role:** IT Manager'));
+assert(llmsText.includes('IT Manager'));
 assert.equal(person.url, `${productionOrigin}/`);
 assert(person.knowsAbout.includes('Payment gateways'));
-assert(person.knowsAbout.includes('Generative AI'));
+assert(person.knowsAbout.includes('IT service delivery'));
+assert(person.knowsAbout.includes('Google Cloud Storage'));
 
 for (const [relation, target] of [
 	['canonical', `${productionOrigin}/`],
@@ -113,11 +119,12 @@ assert(llmsText.includes(`[JSON-LD profile](${productionOrigin}/profile.json)`))
 
 const publiclyExtractableText = [html, profileJson, profileMarkdown, llmsText].join('\n');
 assert(
-	!publiclyExtractableText.includes('Interim Senior Technology Lead'),
-	'Retired current-title wording leaked into public site content.',
+	!publiclyExtractableText.includes('primary Scrum Master'),
+	'The former Scrum Master responsibility is still described as current.',
 );
 for (const entry of [
-	'Jun 2026 to Present: Senior Technology Lead, Payreto Services Inc.',
+	'Dec 2026 to Present: Interim Jr. Technology Manager, Payreto Services Inc.',
+	'Jun 2026 to Dec 2026: Interim Senior Technology Lead, Payreto Services Inc.',
 	'Jan 2025 to May 2026: Technology Lead, Payreto Services Inc.',
 	'Oct 2022 to Jan 2025: Client Solutions Specialist, Payreto Services Inc.',
 	'May 2019 to Oct 2022: Payment Gateway Specialist, Payreto Services Inc.',
